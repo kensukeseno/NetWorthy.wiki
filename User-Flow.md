@@ -1,6 +1,10 @@
-# USER-FLOW
+# 📱 Financial Tracker App Documentation
 
-## 1. Authentication (Entry Point)
+---
+
+## 🧭 USER FLOW
+
+### 1. Authentication (Entry Point)
 **Purpose:** Enable secure access to the app.
 
 - **Start App**
@@ -18,8 +22,8 @@
 
 ---
 
-## 2. Dashboard Overview
-**Purpose:** Central hub to access all financial tools
+### 2. Dashboard Overview
+**Purpose:** Central hub to access all financial tools.
 
 - **View:**
   - Total net worth (multi-currency)
@@ -32,8 +36,8 @@
 
 ---
 
-## 3. Stock Tracking (Real-Time via API)
-**Purpose:** Track real-time stock values
+### 3. Stock Tracking (Real-Time via API)
+**Purpose:** Track real-time stock values.
 
 - **[Add Stock]**
   - Enter stock ticker, quantity  
@@ -46,8 +50,8 @@
 
 ---
 
-## 4. Loan Management
-**Purpose:** Track loan balance and monthly progress
+### 4. Loan Management
+**Purpose:** Track loan balance and monthly progress.
 
 - **[Add Loan]**
   - Enter: Loan Amount, Interest Rate, Term, Monthly Payment  
@@ -61,8 +65,8 @@
 
 ---
 
-## 5. Multi-Currency Asset Input
-**Purpose:** Allow users to enter assets in various currencies
+### 5. Multi-Currency Asset Input
+**Purpose:** Allow users to enter assets in various currencies.
 
 - **[Add Asset]**
   - Enter: Asset Type, Value, Currency  
@@ -73,8 +77,8 @@
 
 ---
 
-## 6. Multi-Currency Total Value Display
-**Purpose:** Show total net worth in different currencies
+### 6. Multi-Currency Total Value Display
+**Purpose:** Show total net worth in different currencies.
 
 - From Dashboard  
   - Select dropdown (e.g., USD, EUR, CAD)  
@@ -82,8 +86,8 @@
 
 ---
 
-## 7. Asset Fluctuation Graphs
-**Purpose:** Visualize changes in asset values
+### 7. Asset Fluctuation Graphs
+**Purpose:** Visualize changes in asset values.
 
 - Navigate to [Graphs]  
   - Select asset type (Stocks, Real Estate, etc.)  
@@ -92,7 +96,7 @@
 
 ---
 
-## 8. Personal Details Management
+### 8. Personal Details Management
 - From [Dashboard] or [Profile Icon]  
   - Navigate to [Account / Profile Settings]  
 
@@ -115,3 +119,51 @@
   - Change Password  
   - Enable 2FA (Two-Factor Authentication)  
   - Delete Account  
+
+---
+
+## 🛠️ TECH STACK OVERVIEW
+
+### 💻 Frontend
+
+| Feature               | Technology                         |
+|----------------------|-------------------------------------|
+| Framework            | **Next.js 15** (App Router)         |
+| Language             | **TypeScript**                      |
+| Styling              | **Tailwind CSS**                    |
+| UI Components        | **Tailwind UI** (Free version)      |
+| Design Tool          | **Figma**                           |
+| Authentication (UI)  | **Google Sign-In** via `next-auth` |
+
+---
+
+### 🧠 Backend
+
+| Feature               | Technology                              |
+|----------------------|------------------------------------------|
+| Runtime              | **Node.js**                              |
+| Authentication       | **NextAuth.js** (Google Provider)        |
+| ORM                  | **Prisma**                               |
+| Database             | **PostgreSQL** (local or hosted)         |
+
+---
+
+## 🔒 Security & Account Management
+
+- **Authentication:** Google Sign-In via `next-auth`
+- **Password-less Login:** Optional via OAuth
+- **2FA (Planned Feature):** To be integrated using `next-auth` or external providers
+- **Data Privacy:** Enforced through secure API access and role-based permissions (future scope)
+
+---
+
+## 🧪 Development Notes
+
+- Use `.env.local` for environment variables like DB connection strings, Google OAuth credentials, etc.
+- Development mode can use SQLite for local testing if PostgreSQL is unavailable.
+- For production, PostgreSQL should be hosted on a secure cloud provider like Supabase, Railway, or Neon.
+
+---
+
+## 🗂️ Repository Structure (Recommended)
+
